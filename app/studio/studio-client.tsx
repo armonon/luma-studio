@@ -1264,6 +1264,7 @@ export default function SpatialStudio({ desktop = false, tabletMode = false, pho
   const cursorDocumentSize = activeTool === "capture-brush" && captureSampling ? captureRadius * 2 : brushSize;
   const cursorBasePresentation = dynamicCursorPresentation(activeTool, {
     selectionMode,
+    cue: activeTool === "pen" && penPreview?.label ? "snap" : undefined,
     captureSampling: activeTool === "capture-brush" && captureSampling,
     unavailableReason: cursorUnavailableReason,
     needsSourceSample: cursorNeedsSourceSample,
@@ -1297,6 +1298,7 @@ export default function SpatialStudio({ desktop = false, tabletMode = false, pho
     const rect = canvas.getBoundingClientRect();
     const presentation = dynamicCursorPresentation(activeTool, {
       selectionMode,
+      cue: activeTool === "pen" && penPreview?.label ? "snap" : undefined,
       shiftKey: pointer.shiftKey,
       altKey: pointer.altKey,
       captureSampling: activeTool === "capture-brush" && captureSampling,

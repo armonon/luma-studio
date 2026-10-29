@@ -1,0 +1,124 @@
+TAP version 13
+# Subtest: a layer close to the canvas edge is pulled flush against it
+ok 1 - a layer close to the canvas edge is pulled flush against it
+  ---
+  duration_ms: 2.575708
+  type: 'test'
+  ...
+# Subtest: a layer well clear of every target is left exactly where it was
+ok 2 - a layer well clear of every target is left exactly where it was
+  ---
+  duration_ms: 0.634459
+  type: 'test'
+  ...
+# Subtest: the layer's centre snaps to the canvas centre, not just its edges
+ok 3 - the layer's centre snaps to the canvas centre, not just its edges
+  ---
+  duration_ms: 0.1535
+  type: 'test'
+  ...
+# Subtest: a guide is a snap target alongside the canvas edges
+ok 4 - a guide is a snap target alongside the canvas edges
+  ---
+  duration_ms: 0.124917
+  type: 'test'
+  ...
+# Subtest: the snap threshold is measured in screen pixels, so it shrinks as you zoom in
+ok 5 - the snap threshold is measured in screen pixels, so it shrinks as you zoom in
+  ---
+  duration_ms: 0.080792
+  type: 'test'
+  ...
+# Subtest: each axis snaps on its own
+ok 6 - each axis snaps on its own
+  ---
+  duration_ms: 0.111291
+  type: 'test'
+  ...
+# Subtest: dragging a corner pins the opposite one exactly
+ok 7 - dragging a corner pins the opposite one exactly
+  ---
+  duration_ms: 0.193791
+  type: 'test'
+  ...
+# Subtest: the dragged corner lands under the pointer
+ok 8 - the dragged corner lands under the pointer
+  ---
+  duration_ms: 0.066125
+  type: 'test'
+  ...
+# Subtest: every corner pins its own opposite
+ok 9 - every corner pins its own opposite
+  ---
+  duration_ms: 0.426666
+  type: 'test'
+  ...
+# Subtest: a rotated layer scales along its own axes, not the screen's
+ok 10 - a rotated layer scales along its own axes, not the screen's
+  ---
+  duration_ms: 0.291916
+  type: 'test'
+  ...
+# Subtest: dragging a corner past its opposite flips rather than collapsing
+ok 11 - dragging a corner past its opposite flips rather than collapsing
+  ---
+  duration_ms: 0.073708
+  type: 'test'
+  ...
+# Subtest: a corner dropped on its own opposite is clamped to a recoverable sliver
+ok 12 - a corner dropped on its own opposite is clamped to a recoverable sliver
+  ---
+  duration_ms: 0.111042
+  type: 'test'
+  ...
+# Subtest: selection cursor communicates modifier-driven operations
+ok 13 - selection cursor communicates modifier-driven operations
+  ---
+  duration_ms: 1.407875
+  type: 'test'
+  ...
+# Subtest: brush cursor exposes live geometry while capture mode becomes a sampler
+ok 14 - brush cursor exposes live geometry while capture mode becomes a sampler
+  ---
+  duration_ms: 0.087208
+  type: 'test'
+  ...
+# Subtest: cursor feedback makes unavailable and source-sampling states explicit
+ok 15 - cursor feedback makes unavailable and source-sampling states explicit
+  ---
+  duration_ms: 0.092458
+  type: 'test'
+  ...
+# Subtest: brush screen geometry follows zoom and pen pressure without unbounded overlays
+ok 16 - brush screen geometry follows zoom and pen pressure without unbounded overlays
+  ---
+  duration_ms: 0.063834
+  type: 'test'
+  ...
+# Subtest: path arc tables follow cubic Bezier handles instead of anchor chords
+ok 17 - path arc tables follow cubic Bezier handles instead of anchor chords
+  ---
+  duration_ms: 0.960291
+  type: 'test'
+  ...
+# Subtest: path distance sampling honors click-based start offsets and open bounds
+ok 18 - path distance sampling honors click-based start offsets and open bounds
+  ---
+  duration_ms: 0.150458
+  type: 'test'
+  ...
+# Subtest: closed paths wrap distances without stacking glyphs at the final anchor
+ok 19 - closed paths wrap distances without stacking glyphs at the final anchor
+  ---
+  duration_ms: 0.073834
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 653.537583

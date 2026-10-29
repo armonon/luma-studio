@@ -1,0 +1,126 @@
+vite v8.2.0 building client environment for production...
+[2Ktransforming...[plugin rolldown:vite-resolve] Module "module" has been externalized for browser compatibility, imported by "/Users/lillypad/Documents/New project/tcc-operations/repos/luma-studio/node_modules/harfbuzzjs/dist/harfbuzz.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+✓ 2108 modules transformed.
+rendering chunks...
+computing gzip size...
+dist-desktop/assets/__vite-browser-external-Cn0MOYvd.js                 0.10 kB
+dist-desktop/assets/rolldown-runtime-CbXtAM7H.js                        0.58 kB
+dist-desktop/index.html                                                 1.37 kB │ gzip:     0.48 kB
+dist-desktop/assets/recolor.worker-D5jp89qe.js                          3.84 kB
+dist-desktop/assets/mockup.worker-t8lGT6dC.js                          26.57 kB
+dist-desktop/assets/text-shaping.worker-vTWb8G5g.js                    27.28 kB
+dist-desktop/assets/dist-D2gk7mdZ.js                                   32.03 kB
+dist-desktop/assets/vector-offset.worker-DMXcZPG_.js                  103.67 kB
+dist-desktop/assets/vector-boolean.worker-Bj3a8HTy.js                 358.49 kB
+dist-desktop/assets/harfbuzz-9Zbs1aEM.wasm                            433.76 kB │ gzip:   178.32 kB
+dist-desktop/assets/vector-svg-import.worker-b8a1X-lB.js              452.56 kB
+dist-desktop/assets/pdf-vector-operators.worker-5izupmTA.js           458.04 kB
+dist-desktop/assets/pdf-object-import.worker-Cqy_zORR.js              463.89 kB
+dist-desktop/assets/pdf.worker.min-Cur10TvG.js                      1,222.81 kB
+dist-desktop/assets/ort-wasm-simd-threaded.asyncify-CxOG5pUO.wasm  26,861.77 kB │ gzip: 6,762.79 kB
+dist-desktop/assets/campaign-panel-CWIAkTeX.css                         2.61 kB │ gzip:     0.87 kB
+dist-desktop/assets/creative-tools-D5P6WGhc.css                         7.17 kB │ gzip:     2.17 kB
+dist-desktop/assets/index-DbS-fepo.css                                351.11 kB │ gzip:    61.08 kB
+dist-desktop/assets/rotate-ccw-q_46fENz.js                              0.18 kB │ gzip:     0.17 kB
+dist-desktop/assets/creative-tools-2BrOxA-y.js                          0.25 kB │ gzip:     0.21 kB
+dist-desktop/assets/neural-runtime-BqljCjWH.js                          0.27 kB │ gzip:     0.19 kB
+dist-desktop/assets/pipette-Ccz4LZK-.js                                 0.27 kB │ gzip:     0.20 kB
+dist-desktop/assets/image-plus-D9beZ-hF.js                              0.35 kB │ gzip:     0.24 kB
+dist-desktop/assets/scan-search-D0UQgmKV.js                             0.37 kB │ gzip:     0.24 kB
+dist-desktop/assets/smart-content-import-VvDOU_nU.js                    0.64 kB │ gzip:     0.44 kB
+dist-desktop/assets/vector-offset-client-BIQtbZFL.js                    0.70 kB │ gzip:     0.45 kB
+dist-desktop/assets/vector-svg-client-EQNAaOkD.js                       0.71 kB │ gzip:     0.43 kB
+dist-desktop/assets/wand-sparkles-hwwRku5d.js                           0.71 kB │ gzip:     0.38 kB
+dist-desktop/assets/desktop-statusbar-BHchID7p.js                       0.76 kB │ gzip:     0.39 kB
+dist-desktop/assets/vector-boolean-client-BOVoISYs.js                   0.80 kB │ gzip:     0.50 kB
+dist-desktop/assets/undo-2-BhfUze5K.js                                  0.85 kB │ gzip:     0.43 kB
+dist-desktop/assets/text-shaping-client-NVmfzd-N.js                     0.98 kB │ gzip:     0.55 kB
+dist-desktop/assets/rolldown-runtime-Dd_uD5pT.js                        1.10 kB │ gzip:     0.62 kB
+dist-desktop/assets/rename-layer-dialog-ByGcZDfd.js                     1.31 kB │ gzip:     0.68 kB
+dist-desktop/assets/blend-if-range-editor-CfplAj3-.js                   1.40 kB │ gzip:     0.68 kB
+dist-desktop/assets/new-document-dialog-C8p0Qchr.js                     1.75 kB │ gzip:     0.80 kB
+dist-desktop/assets/form-mesh-render-B4ixT0T3.js                        1.79 kB │ gzip:     1.00 kB
+dist-desktop/assets/form-mesh-panel-NK2ymdS2.js                         2.21 kB │ gzip:     1.08 kB
+dist-desktop/assets/batch-2WHT9ajR.js                                   2.38 kB │ gzip:     1.31 kB
+dist-desktop/assets/text-3d-D941tdgq.js                                 2.46 kB │ gzip:     0.90 kB
+dist-desktop/assets/psd-smart-objects-Dc_3KHzD.js                       2.69 kB │ gzip:     1.37 kB
+dist-desktop/assets/vector-preflight-dialog-BcnPSNcv.js                 2.94 kB │ gzip:     1.41 kB
+dist-desktop/assets/focus-import-DczOkfsd.js                            3.16 kB │ gzip:     1.63 kB
+dist-desktop/assets/pdf-import-dialog-CE0bWlFD.js                       3.31 kB │ gzip:     1.43 kB
+dist-desktop/assets/print-output-BJxAqBh0.js                            3.34 kB │ gzip:     1.72 kB
+dist-desktop/assets/user-fonts-CW9XGeli.js                              3.38 kB │ gzip:     1.53 kB
+dist-desktop/assets/vector-path-CW5E6Vfv.js                             3.65 kB │ gzip:     1.44 kB
+dist-desktop/assets/print-export-dialog-Bezd2dlw.js                     3.66 kB │ gzip:     1.59 kB
+dist-desktop/assets/png-stream-9F0Pe1G5.js                              3.84 kB │ gzip:     1.89 kB
+dist-desktop/assets/export-warning-dialog-Ob8ffcPE.js                   3.87 kB │ gzip:     1.73 kB
+dist-desktop/assets/pdf-import-BzWmUn5l.js                              3.92 kB │ gzip:     1.96 kB
+dist-desktop/assets/text-model-D5frZuMl.js                              3.92 kB │ gzip:     1.54 kB
+dist-desktop/assets/lettering-object-panel-Cp6oM3b_.js                  4.19 kB │ gzip:     1.63 kB
+dist-desktop/assets/vector-pdf-CRho6xZ3.js                              4.20 kB │ gzip:     1.89 kB
+dist-desktop/assets/text-font-resources-DqywA9Tg.js                     4.43 kB │ gzip:     2.07 kB
+dist-desktop/assets/text-outline-model-BQ9RFWPE.js                      4.61 kB │ gzip:     2.04 kB
+dist-desktop/assets/bundled-fonts-BuUSX0Th.js                           4.66 kB │ gzip:     2.07 kB
+dist-desktop/assets/action-step-editor-r83PFzi5.js                      4.91 kB │ gzip:     1.84 kB
+dist-desktop/assets/virtual-layer-stack-BzaGWzHN.js                     5.63 kB │ gzip:     2.45 kB
+dist-desktop/assets/neural-vEZzFy2p.js                                  5.76 kB │ gzip:     2.43 kB
+dist-desktop/assets/thumb-dialog-6Rjak3ew.js                            5.77 kB │ gzip:     2.69 kB
+dist-desktop/assets/export-popover-CW2d-VRg.js                          5.80 kB │ gzip:     2.00 kB
+dist-desktop/assets/blend-stack-editor-tSEAPZZf.js                      5.88 kB │ gzip:     2.00 kB
+dist-desktop/assets/studio-icons-Dk9GxLx0.js                            6.58 kB │ gzip:     2.81 kB
+dist-desktop/assets/react-BatatxyT.js                                   7.53 kB │ gzip:     2.88 kB
+dist-desktop/assets/studio-titlebar-BRi-LMG_.js                         7.61 kB │ gzip:     2.28 kB
+dist-desktop/assets/layer-focus-panel-C1QW-fOu.js                       7.69 kB │ gzip:     2.84 kB
+dist-desktop/assets/pro-adjustments-BDWGuldN.js                         7.71 kB │ gzip:     3.30 kB
+dist-desktop/assets/psd-alpha-channels-Bp_YK5wO.js                      7.75 kB │ gzip:     3.05 kB
+dist-desktop/assets/layer-editors-Do9mJ8vs.js                           8.36 kB │ gzip:     2.97 kB
+dist-desktop/assets/pro-adjustment-editor-DfraGqmE.js                   8.77 kB │ gzip:     2.61 kB
+dist-desktop/assets/text-mesh-editor-C1qsKHU-.js                       12.09 kB │ gzip:     5.02 kB
+dist-desktop/assets/vector-construction-panel-7qFAq_kF.js              12.10 kB │ gzip:     4.01 kB
+dist-desktop/assets/tool-dock-BWIO6TNl.js                              12.59 kB │ gzip:     4.08 kB
+dist-desktop/assets/recolor-dialog-D_ZzPGfU.js                         13.52 kB │ gzip:     4.41 kB
+dist-desktop/assets/context-toolbar-DwY1QAdC.js                        13.90 kB │ gzip:     4.32 kB
+dist-desktop/assets/campaign-panel-BGAngmXm.js                         16.21 kB │ gzip:     4.94 kB
+dist-desktop/assets/type-panel-gTqnuJ6G.js                             20.98 kB │ gzip:     5.79 kB
+dist-desktop/assets/layer-style-dialog-Pyem7grj.js                     21.99 kB │ gzip:     5.34 kB
+dist-desktop/assets/figma-export-CTTzQu--.js                           24.63 kB │ gzip:     8.83 kB
+dist-desktop/assets/upscale-dialog-C2E-03SS.js                         25.34 kB │ gzip:     9.43 kB
+dist-desktop/assets/project-B5iQmUkz.js                                35.91 kB │ gzip:    10.76 kB
+dist-desktop/assets/GLTFExporter-CoXtmXou.js                           36.54 kB │ gzip:    10.65 kB
+dist-desktop/assets/mockup-dialog-C6f52_r1.js                          40.95 kB │ gzip:    15.14 kB
+dist-desktop/assets/psd-DMdX0JxO.js                                    64.58 kB │ gzip:    22.20 kB
+dist-desktop/assets/document-IDg3p7nf.js                               70.85 kB │ gzip:    25.27 kB
+dist-desktop/assets/jszip.min-BhaZ3FnA.js                              95.82 kB │ gzip:    28.43 kB
+dist-desktop/assets/glyph-dialog-Djwcmnem.js                          131.24 kB │ gzip:    37.74 kB
+dist-desktop/assets/opentype-CjIninbf.js                              236.11 kB │ gzip:    67.41 kB
+dist-desktop/assets/high-depth-psd-BNEZO5nu.js                        280.91 kB │ gzip:    84.03 kB
+dist-desktop/assets/pdf-object-import-Di56tiJQ.js                     441.65 kB │ gzip:   151.56 kB
+dist-desktop/assets/pdf-DXDMf-t8.js                                   487.98 kB │ gzip:   148.28 kB
+dist-desktop/assets/es-6IR_w4gM.js                                    510.88 kB │ gzip:   204.27 kB
+dist-desktop/assets/three.module-DoBB6BPd.js                          559.43 kB │ gzip:   141.37 kB
+dist-desktop/assets/transformers.web-CeNII8IK.js                      574.12 kB │ gzip:   163.79 kB
+dist-desktop/assets/index-C6DUzwfb.js                               1,049.82 kB │ gzip:   319.60 kB
+
+[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0mapp/engine/vector-delivery-plan.ts is dynamically imported by app/engine/studio.ts but also statically imported by app/engine/vector-delivery.ts, app/engine/vector-pdf.ts, dynamic import will not move module into another chunk.
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0mapp/engine/vector-delivery.ts is dynamically imported by app/engine/studio.ts but also statically imported by app/engine/shape-library.ts, app/engine/vector-delivery-plan.ts, app/studio/panels/vector-construction-panel.tsx, app/studio/text-outline-command.ts, app/studio/vector-command-registry.ts, dynamic import will not move module into another chunk.
+
+[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0mapp/engine/form-studio-bridge.ts is dynamically imported by app/engine/studio.ts but also statically imported by app/engine/form-spatial-bridge.ts, app/studio/studio-client.tsx, dynamic import will not move module into another chunk.
+
+[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0mapp/engine/input-limits.ts is dynamically imported by app/engine/studio.ts but also statically imported by app/engine/batch.ts, app/engine/photoshop-source-export.ts, app/engine/photoshop-tile-source.ts, app/engine/project.ts, app/engine/psd.ts, ..., dynamic import will not move module into another chunk.
+
+✓ built in 10.99s
+[33m[PLUGIN_TIMINGS] [0mYour build spent 96% of 11.0s inside plugin hooks (10.5s).
+Measured inside the callback, so queue time is excluded and time the callback itself awaited is not:
+  - vite:css transform (93%, 10.2s, 7 calls)
+  - vite:asset-import-meta-url transform (92%, 10.1s, 1 call)
+Those rows are 100% of the build; the rest of the 96% is below.
+Not measurable — 2 hooks whose calls overlap, so elapsed time covers work other calls were doing. Profile with `node --cpu-prof`:
+  - vite:worker-import-meta-url transform (8 calls)
+  - vite:css-post renderChunk (78 calls)
+See https://rolldown.rs/reference/InputOptions.checks#plugintimings for more details.
+
